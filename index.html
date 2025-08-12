@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fashion Factory — Quiet Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; background: #ffffff; color: #0f1724; }
+    header { padding: 18px; border-bottom: 1px solid #f3f4f6; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; }
+    nav a { margin: 0 10px; text-decoration: none; color: #6b7280; font-size: 14px; }
+    .btn { background: #b5883e; color: white; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+    .container { max-width: 1100px; margin: auto; padding: 24px; }
+    .hero { display: grid; grid-template-columns: 1fr 420px; gap: 32px; align-items: center; margin-top: 24px; }
+    .hero img { width: 100%; border-radius: 12px; }
+    h1 { font-family: 'Playfair Display', serif; font-size: 44px; margin-bottom: 12px; }
+    p { line-height: 1.6; color: #6b7280; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { border: 1px solid #f1f1f1; border-radius: 12px; padding: 16px; background: #fff; }
+    .card img { width: 100%; height: 240px; object-fit: cover; border-radius: 8px; }
+    .card h4 { margin: 12px 0 6px; font-size: 16px; }
+    .price { font-weight: 700; color: #0f1724; }
+    footer { padding: 22px 0; color: #6b7280; text-align: center; border-top: 1px solid #f3f4f6; margin-top: 40px; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Fashion Factory</div>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#shop" class="btn">Shop Collection</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Quiet luxury — pieces you keep forever.</h1>
+        <p>Fashion Factory designs elevated essentials for women who prefer timeless pieces over trends. Thoughtful tailoring, premium-feel fabrics, and approachable pricing.</p>
+        <a href="#shop" class="btn">Shop the Collection</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1530887523452-45b6a3b9a9b6?q=80&w=1200&auto=format&fit=crop" alt="Fashion model">
+      </div>
+    </section>
+
+    <section id="shop">
+      <h2>Best Sellers</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975919873-3f7de2b3f0c4?q=80&w=1200&auto=format&fit=crop" alt="Silk Slip Dress">
+          <h4>Silk Slip Dress</h4>
+          <div class="price">N$ 799</div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop" alt="Tailored Blazer">
+          <h4>Tailored Blazer</h4>
+          <div class="price">N$ 1299</div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1542089363-2c0b7b5a9b2a?q=80&w=1200&auto=format&fit=crop" alt="Signature Scarf">
+          <h4>Signature Scarf</h4>
+          <div class="price">N$ 399</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Fashion Factory</h2>
+      <p>Fashion Factory was founded to give women access to elevated wardrobe essentials that combine thoughtful design and affordability. We believe in slow style — producing fewer, better pieces that stand the test of time.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: info@fashionfactory.com</p>
+      <p>Instagram: @fashionfactory</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Fashion Factory — Quiet Luxury
+  </footer>
+</body>
+</html>
